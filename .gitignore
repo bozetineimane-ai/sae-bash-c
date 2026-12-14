@@ -1,0 +1,5 @@
+c/*.o
+c/*.a
+c/cipher
+c/decipher
+c/findkey
